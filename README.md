@@ -31,4 +31,16 @@
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ChrisAltF4&layout=compact&theme=gotham&hide_border=true" />
 </div>
--->
+
+---
+
+### 🎮 Hobbies
+- Playing videogames
+- Watch movies and TV shows
+- Listen to music
+
+---
+
+### Contact
+- University email: cmarquezs@cuc.edu.co
+- Personal email: christianmarquezsandoval2008@gmail.com
