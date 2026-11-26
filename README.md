@@ -42,7 +42,7 @@
 ---
 
 ### 🎓University
-- University of the Coast
+- University of the Coast (CUC)
 - University email: cmarquezs@cuc.edu.co
 
 ---
