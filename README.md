@@ -41,6 +41,11 @@
 
 ---
 
-### Contact
+### 🎓University
+- University of the Coast
 - University email: cmarquezs@cuc.edu.co
+
+---
+
+### Contact
 - Personal email: christianmarquezsandoval2008@gmail.com
